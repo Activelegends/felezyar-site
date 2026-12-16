@@ -1,0 +1,17 @@
+{
+  "name": "فلزیار — خریدار ضایعات فلزی در تهران",
+  "short_name": "فلزیار",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/assets/images/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
